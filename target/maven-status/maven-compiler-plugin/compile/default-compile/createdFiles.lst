@@ -1,0 +1,4 @@
+com\mycompany\prueba1\dao\usuariodao.class
+com\mycompany\prueba1\conexion\conexionBD.class
+com\mycompany\prueba1\modelo\usuario.class
+com\mycompany\prueba1\principal\principal.class
